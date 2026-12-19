@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center:
+}
+card{
+    width: 200px;
+    background: white;
+    margin: 50px;
+    padding: 20px;
+    border-top: orange;
+    border-radius:20px ;
+    box-shadow: 3px 3px 10px gray;
+    text-align: center;
+}
+img{
+    width: 100pxpx;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid gray;
+    margin: 70px auto auto;
+}
+.title{
+    color: gray;
+    margin-top: 0;
+}
